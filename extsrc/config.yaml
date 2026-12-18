@@ -1,6 +1,6 @@
 schema: 1
 name: spectask
-version: "2.2.0"
+version: "2.3.0"
 
 hints:
   global:
@@ -47,6 +47,11 @@ skills:
   spectask-from-jira.md:
     name: spectask-from-jira
     description: "Import Jira tickets into spec/tasks/{task-code}-{slug}/; codebase analysis for Step 2-3; offline fallback."
+    required-read:
+      - spec/main.md
+  spectask-from-research.md:
+    name: spectask-from-research
+    description: "Turn a design package or research (RX) into spec/tasks/{task-code}-{slug}/; short inline code verification; open questions go to the user or follow-up research."
     required-read:
       - spec/main.md
   spectask-create.md:
